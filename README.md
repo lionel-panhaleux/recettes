@@ -47,6 +47,7 @@
 - [Ramen](pages/ramen.md)
 - [Rôti de Lotte](pages/roti-lotte.md)
 - [Taboulet](pages/taboulet.md)
+- [Tomates aux œufs](pages/tomates-aux-oeufs.md)
 - [Tofu Frit](pages/tofu-frit.md)
 - [Yak Gochujang](pages/yak-gochujang.md)
 - [Yakisoba](pages/yakisoba.md)
