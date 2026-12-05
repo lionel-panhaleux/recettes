@@ -20,4 +20,6 @@
 4. Retirer le laurier. Ajouter une cuillère à soupe de crème fraîche. Assaisonner avec un mélange de poivre noir et de tout-épice (piment de Jamaïque) tant pour tant.
 5. Servir avec des linguine ou des spaghetti
 
-La bolognaise peut aussi servir de garniture pour des lasagnes aux côtés d'une belle [Béchamel](bechamel.md)
+---
+
+_La bolognaise peut aussi servir de garniture pour des lasagnes aux côtés d'une belle [Béchamel](bechamel.md)._

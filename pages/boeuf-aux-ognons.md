@@ -29,4 +29,6 @@
 4. Sauter le bœuf avec l'ail, le gingembre, et le piment, déglacer au vermouth ou au saké
 5. Ajouter la sauce, les ognons, les verts d'ognons nouveaux, et un trait d'huile de sésame
 
-_On peut remplacer la sauce hoisin par de la sauce huître et/ou utiliser en parts égales de la sauce soja claire et sombre_
+---
+
+_On peut remplacer la sauce hoisin par de la sauce huître et/ou utiliser en parts égales de la sauce soja claire et sombre._

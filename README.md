@@ -16,6 +16,7 @@
 - [Bœuf aux ognons](pages/boeuf-aux-ognons.md)
 - [Bolognaise](pages/bolognaise.md)
 - [Brandade de Morue](pages/brandade-de-morue.md)
+- [Bulgogi](pages/bulgogi.md)
 - [Carbonara](pages/carbonara.md)
 - [Chili con Carne](pages/chili-con-carne.md)
 - [Colcannon](pages/colcannon.md)
@@ -26,6 +27,7 @@
 - [Curry Vert Thaï](pages/curry-vert-thai.md)
 - [Fajitas](pages/fajitas.md)
 - [Galettes Bretonnes](pages/galettes-bretonnes.md)
+- [Jajangmyeon](pages/jajangmyeon.md)
 - [Kamo Soba](pages/kamo-soba.md)
 - [Kongguksu](pages/kongguksu.md)
 - [Kwati](pages/kwati.md)
@@ -118,6 +120,7 @@
 ### Crèmes
 
 - [Crème pâtissière](pages/creme-patissiere.md)
+- [Crème chantilly](pages/creme-chantilly.md)
 
 ---
 
